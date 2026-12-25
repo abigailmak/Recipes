@@ -138,11 +138,11 @@ h1 {
 
 .corner-plant {
   position: absolute;
-  top: 0.5rem;
-  right: 1rem;
+  top: 0;
+  right: 0;
   z-index: 0;
-  width: 170px;
-  max-width: 22%;
+  width: 260px;
+  max-width: 32%;
   pointer-events: none;
 }
 
