@@ -1,10 +1,49 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-  <title>Cooking</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cooking | Recipe Repository</title>
+  <link rel="stylesheet" href="css/style.css">
 </head>
+
 <body>
-  <h1>Cooking</h1>
-  <p>Lets cook</p>
+  <button class="menu-button" id="menuButton" aria-label="Open menu" aria-expanded="false">
+    ☰
+  </button>
+
+  <aside class="side-menu" id="sideMenu">
+    <h2>Kitchen Drawers</h2>
+    <a href="index.html">Home</a>
+    <a href="baking.html">Baking</a>
+    <a href="cooking.html">Cooking</a>
+  </aside>
+
+  <main class="content">
+    <p class="eyebrow">From the stovetop</p>
+    <h1>Cooking</h1>
+
+    <section class="recipe-grid">
+      <article class="recipe-card">
+        <img src="images/chicken-pasta.jpg" alt="Chicken pasta">
+        <div class="recipe-card-content">
+          <p class="recipe-category">Main dish</p>
+          <h2>Chicken Pasta</h2>
+          <p>Average time: 40 minutes</p>
+        </div>
+      </article>
+
+      <article class="recipe-card">
+        <img src="images/tomato-soup.jpg" alt="Tomato soup">
+        <div class="recipe-card-content">
+          <p class="recipe-category">Soup</p>
+          <h2>Tomato Soup</h2>
+          <p>Average time: 35 minutes</p>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <script src="js/menu.js"></script>
 </body>
 </html>
