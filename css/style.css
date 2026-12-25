@@ -131,7 +131,37 @@ h1 {
 }
 
 .recipe-page {
+  position: relative;
+  overflow: hidden;
   width: min(1000px, 94%);
+}
+
+.corner-plant {
+  position: absolute;
+  top: 0.5rem;
+  right: 1rem;
+  z-index: 0;
+  width: 170px;
+  max-width: 22%;
+  pointer-events: none;
+}
+
+.page-heading,
+.recipe-tools,
+.recipe-grid {
+  position: relative;
+  z-index: 1;
+}
+
+.page-heading .eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.rolling-pin {
+  width: 65px;
+  height: auto;
 }
 
 .page-heading h1 {
@@ -238,6 +268,17 @@ h1 {
 }
 
 @media (max-width: 600px) {
+    .corner-plant {
+    top: 0.5rem;
+    right: 0.5rem;
+    width: 110px;
+    max-width: 30%;
+  }
+
+  .rolling-pin {
+    width: 48px;
+  }
+  
   .content.recipe-page {
     padding: 3.5rem 1rem 2rem;
   }
