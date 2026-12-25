@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cinnamon Rolls | Recipe Repository</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+  <button class="menu-button" id="menuButton" aria-label="Open menu" aria-expanded="false">
+    ☰
+  </button>
+
+  <aside class="side-menu" id="sideMenu">
+    <h2>Kitchen Drawers</h2>
+    <a href="../index.html">Home</a>
+    <a href="../baking.html">Baking</a>
+    <a href="../cooking.html">Cooking</a>
+  </aside>
+
+  <main class="content recipe-detail">
+    <p class="eyebrow">Baking</p>
+    <h1>Cinnamon Rolls</h1>
+
+    <img
+      class="recipe-detail-image"
+      src="../images/Cinnamon Rolls.png"
+      alt="Cinnamon rolls">
+
+    <p class="recipe-description">
+      Warm, soft cinnamon rolls with a sweet brown-sugar filling.<br> 
+      Please note that this is not my recipe, these are the links from which I've Frankensteined this recipe.<br>
+      https://sallysbakingaddiction.com/easy-cinnamon-rolls-from-scratch/<br>
+      https://cakewhiz.com/easy-cinnamon-roll-icing-recipe/
+    </p>
+
+    <div class="recipe-meta">
+      <span>Prep: 1 hour, 40 minutes</span>
+      <span>Cook: 25 minutes</span>
+      <span>Total: 2 hours, 5 minutes</span>
+    </div>
+
+    <section class="recipe-section">
+      <h2>Ingredients</h2>
+
+      <h3>Dough</h3>
+      <ul>
+        <li>2 and 3/4 cups (344g) all-purpose flour</li>
+        <li>1/4 cup (50g) granulated sugar</li>
+        <li>1/2 teaspoon salt</li>
+        <li>3/4 cup (180l) whole milk</li>
+        <li>3 tablespoons (43g) butter</li>
+        <li>2 and 1/4 teaspoons (1 packet) active dry yeast</li>
+        <li>1 egg</li>
+      </ul>
+
+      <h3>Filling</h3>
+      <ul>
+        <li>3 tablespoons (43g) butter, extra soft</li>
+        <li>1/3 cup (50g) brown sugar</li>
+        <li>1 tablespoon ground cinnamon</li>
+      </ul>
+
+    <h3>Icing</h3>
+      <ul>
+        <li>3 cups Powdered Sugar</li>
+        <li>1/2 cup room temperature butter</li>
+        <li>2 teaspoons Vanilla extract</li>
+        <li>2-3 tablespoons Whole milk</li>
+      </ul>
+    </section>
+
+    <section class="recipe-section">
+      <h2>Steps</h2>
+
+      <ol>
+        <li>Whisk the flour, sugar, and salt together in a large bowl. Set aside.</li>
+        <li>Heat the milk and butter until about 110&deg;F, wisk the yeast until disolved, and let sit for 5-10 minutes.</li>
+        <li>Add the egg into the yeast mixture, then wisk gently till combined.</li>
+        <li>Mix wet and dry ingredients until a soft dough forms.</li>
+        <li>Transfer dough to a lightly floured surface, then kneed for 3-5 minutes. This can also be done in a mixer on low-medium speed.</li>
+        <li>Place in a lightly greased bowl, cover, and let the dough rest for any time between 10 minutes and a few hours.</li>
+        <li>While the dough is resting, combine the ingredients for the filling. If its not combining well, microwave for 10 seconds, then press out any chunks.</li>
+        <li>After resting, roll the dough out. Bonus points if its in a rectangle. Spread the filling evenly.</li>
+        <li>You may either roll the dough into one log, or use a pizza cutter to cut strips. Either way, you'll cut your cinnamon rolls and place them in a lightly greased pan.</li>
+        <li>Let the pan rest for another 20-30 minutes in a warm place or overnight in the fridge.</li>
+        <li>While resting, preheat the oven to 375&deg;F and mix the ingredients for icing.</li>
+        <li>When resting is complete and the oven is preheated, bake for 24-27 minutes or until lightly browned.</li>
+        <li>Wait to cool, top with icing, and enjoy!</li>
+        <li>Store in the fridge for up to a weak or on the counter for a few days. Always keep the icing in the fridge.</li>
+      </ol>
+    </section>
+  </main>
+
+  <script src="../js/menu.js"></script>
+</body>
+</html>
