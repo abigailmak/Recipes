@@ -1,3 +1,13 @@
+:root {
+  --wine: #4d0f20;
+  --olive: #354033;
+  --wood: #76513a;
+  --cream: #f6f0e4;
+  --paper: rgba(255, 252, 244, 0.94);
+  --brass: #bd9251;
+  --text: #332a25;
+}
+
 .menu-button {
   position: fixed;
   top: 1.5rem;
