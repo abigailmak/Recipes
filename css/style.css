@@ -1,47 +1,131 @@
 :root {
   --wine: #4d0f20;
   --olive: #354033;
-  --wood: #76513a;
   --cream: #f6f0e4;
   --paper: rgba(255, 252, 244, 0.94);
   --brass: #bd9251;
   --text: #332a25;
 }
 
-.menu-button {
-  position: fixed;
-  top: 1.5rem;
-  left: 1.5rem;
-  z-index: 10;
-  border: 0;
-  color: var(--cream);
-  background: transparent;
-  cursor: pointer;
-  font-size: 2.5rem;
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: var(--wine);
+  color: var(--text);
+  font-family: Georgia, "Times New Roman", serif;
+  line-height: 1.6;
+}
+
+.content {
+  width: min(900px, 90%);
+  min-height: 80vh;
+  margin: 10vh auto;
+  padding: 5rem;
+  background: var(--paper);
+  border-radius: 12px;
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.25);
+}
+
+h1 {
+  max-width: 700px;
+  color: var(--olive);
+  font-size: clamp(2.5rem, 7vw, 5rem);
   line-height: 1;
 }
+
+.eyebrow {
+  color: var(--brass);
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+}
+
+.category-links a {
+  display: inline-block;
+  margin: 1rem 1rem 0 0;
+  padding: 0.8rem 1.2rem;
+  color: var(--cream);
+  background: var(--olive);
+  border-radius: 6px;
+  text-decoration: none;
+}
+
+/* Menu button */
+
+.menu-button {
+  position: fixed;
+  top: 1.25rem;
+  left: 1.25rem;
+  z-index: 10;
+
+  width: 3.25rem;
+  height: 3.25rem;
+
+  border: 2px solid var(--brass);
+  border-radius: 8px;
+  color: var(--wine);
+  background: var(--cream);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+
+  cursor: pointer;
+  font-size: 2.25rem;
+  line-height: 1;
+}
+
+/* Sliding kitchen drawer */
 
 .side-menu {
   position: fixed;
   inset: 0 auto 0 0;
   z-index: 9;
+
   width: min(320px, 85vw);
-  padding: 6rem 2rem 2rem;
+  padding: 12rem 2rem 2rem;
+
   background: var(--olive);
+  box-shadow: 8px 0 25px rgba(0, 0, 0, 0.3);
+
   transform: translateX(-100%);
   transition: transform 0.3s ease;
-  box-shadow: 8px 0 25px rgba(0, 0, 0, 0.3);
 }
 
 .side-menu.open {
   transform: translateX(0);
 }
 
-.side-menu {
-  padding-top: 12rem;
-}
-
 .side-menu h2 {
   margin: 0 0 4rem;
   color: var(--cream);
+  font-size: 2rem;
+}
+
+.side-menu a {
+  display: block;
+  padding: 1rem 0;
+
+  color: var(--cream);
+  border-bottom: 1px solid rgba(246, 240, 228, 0.3);
+
+  font-size: 1.5rem;
+  text-decoration: none;
+}
+
+.side-menu a:hover {
+  color: var(--brass);
+}
+
+/* Smaller screens */
+
+@media (max-width: 600px) {
+  .content {
+    width: 92%;
+    padding: 4rem 1.5rem;
+  }
+
+  h1 {
+    font-size: 3rem;
+  }
 }
