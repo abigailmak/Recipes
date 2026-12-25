@@ -148,6 +148,7 @@ h1 {
 .search-box {
   display: flex;
   flex: 1;
+  min-width: 0;
   align-items: center;
   gap: 0.6rem;
   padding: 0.7rem 1rem;
@@ -169,6 +170,8 @@ h1 {
 }
 
 #recipeFilter {
+  width: 320px;
+  flex: 0 0 320px;
   padding: 0.7rem 1rem;
   border: 2px solid #bd9251;
   border-radius: 999px;
@@ -233,6 +236,12 @@ h1 {
   .recipe-tools {
     align-items: stretch;
     flex-direction: column;
+  }
+  
+  #recipeFilter,
+  .search-box {
+    width: 100%;
+    flex: none;
   }
 
   .recipe-grid {
