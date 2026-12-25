@@ -19,30 +19,48 @@
     <a href="cooking.html">Cooking</a>
   </aside>
 
-  <main class="content">
+  <main class="content recipe-page">
+  <div class="page-heading">
     <p class="eyebrow">From the stovetop</p>
     <h1>Cooking</h1>
+  </div>
 
-    <section class="recipe-grid">
-      <article class="recipe-card">
-        <img src="images/chicken-pasta.jpg" alt="Chicken pasta">
-        <div class="recipe-card-content">
-          <p class="recipe-category">Main dish</p>
-          <h2>Chicken Pasta</h2>
-          <p>Average time: 40 minutes</p>
-        </div>
-      </article>
+  <div class="recipe-tools">
+    <label class="search-box">
+      <span>⌕</span>
+      <input type="search" id="recipeSearch" placeholder="Search recipes">
+    </label>
 
-      <article class="recipe-card">
-        <img src="images/tomato-soup.jpg" alt="Tomato soup">
-        <div class="recipe-card-content">
-          <p class="recipe-category">Soup</p>
-          <h2>Tomato Soup</h2>
-          <p>Average time: 35 minutes</p>
-        </div>
-      </article>
-    </section>
-  </main>
+    <select id="recipeFilter">
+      <option value="all">Filter</option>
+      <option value="main">Main dish</option>
+      <option value="soup">Soup</option>
+      <option value="side">Side dish</option>
+    </select>
+  </div>
+
+  <section class="recipe-grid">
+
+    <article class="recipe-card" data-category="main">
+      <img src="images/chicken-pasta.jpg" alt="Chicken pasta">
+      <div class="recipe-card-content">
+        <h2>Chicken Pasta</h2>
+        <p>A warm and filling weeknight dinner.</p>
+        <span>40 minutes</span>
+      </div>
+    </article>
+
+    <article class="recipe-card" data-category="soup">
+      <img src="images/tomato-soup.jpg" alt="Tomato soup">
+      <div class="recipe-card-content">
+        <h2>Tomato Soup</h2>
+        <p>Rich, cozy, and perfect with bread.</p>
+        <span>35 minutes</span>
+      </div>
+    </article>
+
+  </section>
+</main>
 
   <script src="js/menu.js"></script>
 </body>
