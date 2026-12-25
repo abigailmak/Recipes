@@ -39,6 +39,7 @@ h1 {
 
 .eyebrow {
   color: var(--brass);
+  font-size: 1.25rem;
   letter-spacing: 0.15em;
   text-transform: uppercase;
 }
@@ -147,8 +148,8 @@ h1 {
 }
 
 .cooking-pan-icon {
-  width: 55px;
-  max-width: 55px;
+  width: 85px;
+  max-width: 85px;
   height: auto;
   flex-shrink: 0;
 }
@@ -167,7 +168,7 @@ h1 {
 }
 
 .rolling-pin {
-  width: 65px;
+  width: 85px;
   height: auto;
 }
 
