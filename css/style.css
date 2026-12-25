@@ -146,6 +146,13 @@ h1 {
   pointer-events: none;
 }
 
+.cooking-pan-icon {
+  width: 55px;
+  max-width: 55px;
+  height: auto;
+  flex-shrink: 0;
+}
+
 .page-heading,
 .recipe-tools,
 .recipe-grid {
