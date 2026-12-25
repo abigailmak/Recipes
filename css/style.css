@@ -36,3 +36,12 @@
 .side-menu.open {
   transform: translateX(0);
 }
+
+.side-menu {
+  padding-top: 12rem;
+}
+
+.side-menu h2 {
+  margin: 0 0 4rem;
+  color: var(--cream);
+}
