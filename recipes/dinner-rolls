@@ -1,1 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dinner Rolls | Recipe Repository</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+  <button class="menu-button" id="menuButton" aria-label="Open menu" aria-expanded="false">
+    ☰
+  </button>
+
+  <aside class="side-menu" id="sideMenu">
+    <h2>Kitchen Drawers</h2>
+    <a href="../index.html">Home</a>
+    <a href="../baking.html">Baking</a>
+    <a href="../cooking.html">Cooking</a>
+  </aside>
+
+  <main class="content recipe-detail">
+    <p class="eyebrow">Baking</p>
+    <h1>Dinner Rolls</h1>
+
+    <img
+      class="recipe-detail-image"
+      src="../images/Dinner Rolls.png"
+      alt="Dinner Rolls">
+
+    <p class="recipe-description">
+      Soft, yeasty honey butter rolls. These are an excellent addition to any dish with a rich sauce, gravy, or broth. Below is the Facebook link where I found this recipe. As per usual, I did make some slight alterations.<br>
+      <li><a heref="https://www.facebook.com/reel/892342013932921">add in the real url</a></li>
+    </p>
+
+    <div class="recipe-meta">
+      <span>Prep: 45 minutes</span>
+      <span>Cook: 40 minutes</span>
+      <span>Rest: 3 hours</span>
+      <span>Total: 4 hours, 5 minutes</span>
+    </div>
+
+    <section class="recipe-section">
+      <h2>Ingredients</h2>
+      <ul>
+        <li>840g flour (bread or AP)</li>
+        <li>395g warm water</li>
+        <li>18g instant yeast</li>
+        <li>2 large eggs</li>
+        <li>105g honey</li>
+        <li>56g salted butter, softened</li>
+        <li>12g salt</li>
+      </ul>
+    </section>
+
+    <section class="recipe-section">
+      <h2>Steps</h2>
+
+      <ol>
+        <li>Wisk warm water, honey, and instant yeast till yeast disolves. Let sit for 5-10 minutes for yeast to start to bloom.</li>
+        <li>Once yeast blooms, add in the eggs and mix till combined.</li>
+        <li>In a mixer with dough hook, combine the flour, salt, and yeast mixture. Leave butter out till later.</li>
+        <li>Mix on low for about 15 minutes until you have a soft, smooth dough that is close to passing the windowpane test. You can do this in increments to make sure your mixer doesn't over heat.</li>
+        <li>At this point, add in the softened butter one tablespoon at a time, mixing until combined before addint the next piece.</li>
+        <li>Mix for a few more minutes until the dough becomes smooth, strong, and shiny. If it's extremely sticky, mix for longer until it comes together on the dough hook.</li>
+        <li>Shape it into a ball and cover. Let rise in a warm place for about 2 hours or until it doubles in size.</li>
+        <li>Once doubled, do not punch the dough down! I know it's fun, but we want to preserve the fluffiness.</li>
+        <li>Gently defalte the dough and divide into 15-24 rolls. I usually measure each piece to be about the size of my palm, or around 60g each. This makes me about 24 rolls. The dough will be sticky, but thats okay! It's part of what makes it sticky.</li>
+        <li>To shape, cup your hands and pull the dough ball towards you to tighten the outer layer and create a smooth, round dough ball. The goal here is to create tension on the face of the dough ball.</li>
+        <li>Place buns on a lightly greased parchment-lined baking sheet. I usually fit about 4 in each row since I like the classic look of dinner rolls. If you want them to be more ball shaped, place them further apart.</li>
+        <li>Cover and let rise for another 1-2 hours.</li>
+        <li>Brush the rolls with an egg wash or melted butter, then bake from 375&deg;F for 16-18 minutes. If you rolls are larger, you may need to bake for longer, closer to 25 minutes. I usually bake for 17 or until the rolls are a deep golden brown.</li>
+        <li>Right out of the oven, coat with melted butter and a sprinkle of flaky salt.</li>
+        <li>Let cool and enjoy!</li>
+      </ol>
+    </section>
+  </main>
+
+  <script src="../js/menu.js"></script>
+</body>
+</html>
 
