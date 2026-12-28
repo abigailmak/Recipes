@@ -30,7 +30,7 @@
 
     <p class="recipe-description">
       A soft, yummy, creamy, chicken broth. Below is the link to the recipe on Facebook: <br><br> 
-      <li>https://www.facebook.com/reel/2267338507159235</li>
+      <li><a href="https://www.facebook.com/reel/2267338507159235">https://www.facebook.com/reel/2267338507159235</a></li>
     </p>
 
     <div class="recipe-meta">
@@ -71,14 +71,8 @@
         <li>Add broth, then bring to a boil.</li>
         <li>Once boiling, put in the gnocchi and cook for 2-3 minutes or until they're soft.</li>
         <li>Bring the pot to a low simmer to stir in the cream and parmesan.</li>
-        <li></li>
-        <li></li>
-        <li></li>
-        <li></li>
-        <li></li>
-        <li></li>
-        <li></li>
-        <li></li>
+        <li>Add spinach and stir till sufficiently wilted. If the spinach is frozen, squeeze out the water before adding it into the soup.</li>
+        <li>Add some extra parmesan on top and serve!</li>
       </ol>
     </section>
   </main>
