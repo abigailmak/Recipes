@@ -276,16 +276,29 @@ h1 {
 }
 
 @media (max-width: 600px) {
-    .corner-plant {
+  .corner-plant {
     top: 0.5rem;
-    right: 0.5rem;
-    width: 110px;
-    max-width: 30%;
+    right: 0.25rem;
+    width: 90px;
+    max-width: 25%;
   }
 
-  .rolling-pin {
-    width: 48px;
+  .page-heading {
+    padding-top: 4rem;
   }
+
+  .page-heading .eyebrow {
+    position: relative;
+    z-index: 2;
+    max-width: 100%;
+  }
+
+  .rolling-pin,
+  .cooking-pan-icon {
+    width: 55px;
+    max-width: 55px;
+  }
+}
   
   .content.recipe-page {
     padding: 3.5rem 1rem 2rem;
@@ -328,8 +341,9 @@ h1 {
   box-shadow: 0 12px 24px rgba(61, 48, 40, 0.2);
 }
 
-.recipe-detail {
-  max-width: 800px;
+.recipe-detail a {
+  overflow-wrap: anywhere;
+  word-break: break-word;
 }
 
 .recipe-detail-image {
