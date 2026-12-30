@@ -377,6 +377,19 @@ h1 {
   font-size: 1.8rem;
 }
 
+.recipe-type-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.recipe-detail .rolling-pin,
+.recipe-detail .cooking-pan-icon {
+  width: 65px;
+  max-width: 65px;
+  height: auto;
+  flex-shrink: 0;
+}
 .recipe-section li {
   margin-bottom: 0.75rem;
 }
